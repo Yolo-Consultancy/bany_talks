@@ -38,9 +38,6 @@ export default function Newsletter() {
           <div className="lg:col-span-7 space-y-8">
             <div className="space-y-4">
               <p className="section-label">Newsletter</p>
-              <h2 className="font-display text-3xl sm:text-4xl lg:text-5xl text-stone-100 font-medium leading-tight max-w-lg">
-                Recevez l’essentiel, sans le bruit.
-              </h2>
               <p className="text-stone-500 font-body leading-relaxed max-w-lg">
                 <b>Nouveaux épisodes, analyses, idées clés et ressources sélectionnées</b> autour du business, de l’entrepreneuriat et de l’investissement en RDC et en Afrique.
               </p>

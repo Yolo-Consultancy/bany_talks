@@ -9,7 +9,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: 'Accueil', value: 'home' },
   { label: 'À Propos', value: 'about' },
   { label: 'BTX', value: 'episodes' },
-  { label: 'News Letters', value: 'blog' },
+  { label: 'Newsletter', value: 'blog' },
   { label: 'Contact', value: 'contact' },
 ];
 
